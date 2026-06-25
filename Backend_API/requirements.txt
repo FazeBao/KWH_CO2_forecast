@@ -1,0 +1,16 @@
+# Backend_API/requirements.txt
+
+# Web Framework & Server
+fastapi
+uvicorn
+
+# Database & ORM
+sqlalchemy
+psycopg2-binary
+
+# Data validation & Settings management
+pydantic
+pydantic-settings
+
+# Environment variables
+python-dotenv

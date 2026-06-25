@@ -1,0 +1,23 @@
+# --- Python / Môi trường ảo ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# --- Dữ liệu và Mô hình lớn ---
+# Tùy chọn: Bỏ qua file .h5 vì nó nặng, chỉ giữ lại .tflite để deploy
+AI_model/models/*.h5
+# Bỏ qua dataset thật sau này nếu nó quá nặng (hiện tại blind_data thì có thể giữ)
+# AI_model/data/*.csv 
+
+# --- ESP32 / C++ Build ---
+ESP32/.pio/
+ESP32/build/
+.vscode/
+
+# --- OS generated files ---
+.DS_Store
+Thumbs.db
